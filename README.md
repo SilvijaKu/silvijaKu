@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Silvija!
 
-<!--
-**SilvijaKu/silvijaKu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a fourth-year Multimedia and Computer Design student at VILNIUS TECH, interested in front-end development.
 
-Here are some ideas to get you started:
+I enjoy building websites and web applications using JavaScript and React.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies
+
+- HTML, CSS, JavaScript
+- React, Vite, Bootstrap
+- PHP, MySQL, MariaDB
+- Git, GitHub
+- Figma, Photoshop, Illustrator
+
+### Projects
+
+- [Spare.ly](https://github.com/SilvijaKu/sparely) – Used car parts marketplace (university team project)
+- [Portfolio](https://github.com/SilvijaKu/portfolio) – Personal portfolio website
+- [BMW Parts Store](https://github.com/SilvijaKu/bmw-parts-store) – Car parts catalogue
+
+### Contact
+
+- [Portfolio website](https://silvijakulvietyte.com)
+- [LinkedIn](https://www.linkedin.com/in/silvija-kulvietytė-5521b9281)
+
+Currently looking for a front-end development internship in Vilnius.

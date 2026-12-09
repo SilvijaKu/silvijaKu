@@ -21,6 +21,6 @@ I enjoy building websites and web applications using JavaScript and React.
 ### Contact
 
 - [Portfolio website](https://silvijakulvietyte.com)
-- [LinkedIn](https://www.linkedin.com/in/silvija-kulvietytė-5521b9281)
+- [LinkedIn](https://www.linkedin.com/in/silvija-kulvietyte)
 
 Currently looking for a front-end development internship in Vilnius.
